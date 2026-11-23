@@ -6,3 +6,4 @@ One line per publish, written by .github/workflows/weekly-publish.yml.
 2026-11-02 is-artificial-turf-impervious-surface
 2026-11-09 potty-training-a-puppy-on-artificial-turf
 2026-11-16 sand-bunker-beside-a-backyard-putting-green
+2026-11-23 is-artificial-turf-slippery-when-wet
