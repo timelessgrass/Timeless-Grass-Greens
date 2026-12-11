@@ -15,7 +15,7 @@ faq:
   - q: Will artificial turf get moss in the shade?
     a: 'It can. The Synthetic Turf Council says moss, mold or algae may appear in underused areas of synthetic turf, particularly where it is shaded and damp. It advises removing organic material as soon as possible and brushing, which helps deter organic growth.'
   - q: Can artificial turf go under a tree?
-    a: 'It can, but the digging needs care. <a href="https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf" target="_blank" rel="nofollow noopener">Colorado State University Extension</a> says large tree roots lie mostly in the top 6 to 24 inches of soil, and that surface grading and compaction both damage them. If the tree matters to you, have an arborist look before any work is planned.'
+    a: 'It can, but the digging needs care. <a href="https://extension.colostate.edu/resource/protecting-trees-during-construction/" target="_blank" rel="nofollow noopener">Colorado State University Extension</a> says large tree roots lie mostly in the top 6 to 24 inches of soil, and that surface grading and compaction both damage them. If the tree matters to you, have an arborist look before any work is planned.'
   - q: Is artificial turf cooler in the shade?
     a: 'Much cooler than in sun. In one study collected by a <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11272752/" target="_blank" rel="nofollow noopener">2024 systematic review</a>, synthetic grass averaged 57.5°C (135°F) in sun and 32.2°C (90°F) in shade.'
   - q: Is a groundcover a better choice than turf for shade?
@@ -30,9 +30,9 @@ sources:
   - label: 'Synthetic Turf Council (January 2013, Rev. 1): Guidelines for Maintenance of Infilled Synthetic Turf Sports Fields'
     url: https://cdn.ymaws.com/staging-stc.site-ym.com/resource/resmgr/guidelines/STC_Guidelines_for_Maintenan.pdf
     checked: '2026-09-12'
-  - label: 'Dennis & Jacobi, revised by Hammond, Colorado State University Extension Fact Sheet 7.420 (revised August 2020): Protecting Trees During Construction'
-    url: https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf
-    checked: '2026-09-12'
+  - label: 'Colorado State University Extension Fact Sheet 7.420: Protecting Trees During Construction (reviewed August 2025)'
+    url: https://extension.colostate.edu/resource/protecting-trees-during-construction/
+    checked: '2026-12-08'
   - label: 'Kruse et al., UF/IFAS Extension EP612: Synthetic Turfgrass and the Nine Principles of Florida-Friendly Landscaping'
     url: https://ask.ifas.ufl.edu/publication/EP612
     checked: '2026-09-12'
@@ -114,7 +114,7 @@ Shade also helps turf in one clear way. In one study collected by a [2024 system
 
 Turf is laid over prepared ground and a compacted base, as set out in [what goes under artificial turf](/blog/what-goes-under-artificial-turf/). Under a tree, that ground is root zone.
 
-[Colorado State University Extension](https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf) says large, woody roots grow sideways and lie mostly in the top 6 to 24 inches of soil. Its fact sheet on protecting trees during construction warns that:
+[Colorado State University Extension](https://extension.colostate.edu/resource/protecting-trees-during-construction/) says large, woody roots grow sideways and lie mostly in the top 6 to 24 inches of soil. Its fact sheet on protecting trees during construction warns that:
 
 - **Surface grading** removes topsoil that holds many of the small absorbing roots.
 - **Lowering the grade** near a tree most commonly severs major roots.

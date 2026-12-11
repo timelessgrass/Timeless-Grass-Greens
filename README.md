@@ -4,7 +4,7 @@ Installation website for Timeless Grass & Greens, built with Astro and GSAP. Ast
 
 ## Local development
 
-Use Node 24, matching `netlify.toml`.
+Use Node 24, matching `netlify.toml`. Astro requires Node 22.23.4 or newer.
 
 ```sh
 npm ci
@@ -36,14 +36,26 @@ Articles and guides offer an estimate after the short answer as well as at the e
 
 Reading pages share a text-and-contents grid. `ReadingContents.astro` keeps heading links beside desktop articles and in a native disclosure on phones; it remains open without JavaScript. Article and guide headings stay visible during scrolling and anchor jumps. Checklist lists and scrollable comparison tables use semantic HTML and the existing palette.
 
-The current site contains 89 town/locality pages, six regional-service pages and 29 articles, alongside the service, market and guide pages. The Grand Strand research and expansion queue are in `plans/seo-aeo/`.
+The build reports the current page and indexable-page counts. Published articles with a future publication date remain private until that date. The Grand Strand research and expansion queue are in `plans/seo-aeo/` in the original source checkout.
 
-## Hosting and launch
+## Hosting and release checks
 
 Netlify builds with `npm run build` and publishes `dist`. A push to `main` triggers deployment. This completion pass is local; nothing was pushed or deployed.
 
-The existing installation canonical is configured as `https://www.timelessgrass.com`. The cleaning site's undecided domain does not block this build. Before production launch, verify the installation domain and Netlify form detection, notification recipient and receipt of an approved test lead. Do not treat local mock submission success as delivery evidence.
+The installation canonical is configured as `https://www.timelessgrass.com`. Before a release, verify the built canonical, representative live routes and the publishing workflow. Netlify form detection, the notification recipient and receipt of an approved test lead require their own account-level check. Local mock submission success does not establish delivery.
 
 ## Dependency maintenance
 
-The September 11, 2026 audit reports pre-existing Astro 5 / Sharp / esbuild advisories. This project serves static output and builds checked-in JPEGs, with no upload endpoint or runtime image processing. No exposed path to the cited AVIF-processing or Windows-server issues was found in this configuration. Astro 5 has no patch release that clears the audit; remediation requires a separately verified major upgrade. Do not use an unreviewed force upgrade.
+The December 10, 2026 local maintenance pass upgrades Astro 5.18.2 to 7.5.0 and declares the source checker's `js-yaml` dependency directly. The final lockfile audit reports zero findings after the scoped SVG selector-parser patch below. No forced Astro downgrade was used. Re-run the audit after future dependency updates.
+
+This project serves static output and builds checked-in images. The audit is a dependency inventory, not evidence of an active compromise or a completed application security review. Preserve source, business copy, images, form fields, routing and tracking when verifying upgrades. The private December 10 release evidence is stored in Brian-Richmond/Records/full-sweep-2026-12-10/timeless. Nothing from that pass is pushed until Ty reviews it.
+
+## SVG build dependency patch
+
+The scoped npm override pins `css-what` to `8.1.0` below `svgo`. This addresses the selector parser advisories without downgrading Astro. Keep the checked-in lockfile and supported Node version. Remove the override when upstream accepts the patched version, then rerun the build and tests before release.
+
+## Weekly publication recovery
+
+The weekly workflow catches missed articles since `blog/PUBLISHED.md` began, skipping posts already logged and all future or draft content. A first run without a journal keeps the last-seven-days window. `npm run test:publication` checks both public-build behavior and missed-post recovery. A successful local build is not proof of publication; the workflow checks each released URL after its push.
+
+The weekly selector also verifies the latest journal batch with `--verify-live`, even after more than seven days. A journal entry records the deploy request, not proof that deployment succeeded. Missing or redirected articles are retried with an empty rebuild-trigger commit when needed; unavailable verification fails explicitly. A verified quiet week does not trigger a build.

@@ -120,7 +120,8 @@ const article = (status, body = 'Measure gates and paths before choosing the ins
 test('actual local schemas accept one block and optional zero FAQs while retaining their limits', async () => {
   // Astro resolves these two wrappers during a build. Load the same Zod schemas directly here.
   const source = read('src/content.config.ts')
-    .replace("import { defineCollection, z } from 'astro:content';", `import { z } from ${JSON.stringify(import.meta.resolve('zod'))}; const defineCollection = (config) => config;`)
+    .replace("import { defineCollection } from 'astro:content';", 'const defineCollection = (config) => config;')
+    .replace("import { z } from 'astro/zod';", `import { z } from ${JSON.stringify(import.meta.resolve('zod'))};`)
     .replace("import { glob } from 'astro/loaders';", 'const glob = () => ({});')
     .replace("'./data/service-territory.mjs'", JSON.stringify(new URL('../src/data/service-territory.mjs', import.meta.url).href));
   const { collections } = await import(`data:text/javascript;base64,${Buffer.from(source).toString('base64')}`);

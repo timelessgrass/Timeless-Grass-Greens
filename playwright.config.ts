@@ -13,7 +13,8 @@ export default defineConfig({
     { name: 'mobile', use: { ...devices['iPhone 13'], defaultBrowserType: 'chromium' } },
   ],
   webServer: {
-    command: 'npm run preview -- --host 127.0.0.1 --port 8769',
+    // Keep preview in the foreground when the test runner is launched by an agent.
+    command: 'npm run preview -- --host 127.0.0.1 --port 8769 --ignore-lock',
     url: 'http://127.0.0.1:8769',
     reuseExistingServer: !process.env.CI,
     timeout: 30000,
