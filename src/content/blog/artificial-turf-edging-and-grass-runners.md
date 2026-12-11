@@ -15,7 +15,7 @@ faq:
       Don't count on it. <a href="https://ask.ifas.ufl.edu/publication/AG499" target="_blank" rel="nofollow noopener">UF/IFAS Extension</a>
       says no preemergence herbicide is currently labeled to prevent bermudagrass establishing in Florida's warm-season turfgrasses,
       and that products which injure runners at a lawn edge are not a dependable way to stop them spreading in.
-      <a href="https://content.ces.ncsu.edu/bermudagrass-lawn-maintenance-calendar" target="_blank" rel="nofollow noopener">NC State Extension</a>
+      NC State Extension
       adds that a crisp straight edge is hard to hold with herbicides. A physical border does the steady work.
   - q: How much of a step is too much where turf meets a patio?
     a: >-
@@ -95,7 +95,7 @@ Lawn grasses spread on two kinds of runner. Stolons are stems that run along the
 
 Which runners you're dealing with depends on the lawn next door:
 
-- **Bermudagrass** uses both. Clemson's [Home & Garden Information Center](https://hgic.clemson.edu/factsheet/bermudagrass/) says it is planted throughout South Carolina, and that its runners, above and below ground, are very difficult to control in flowerbeds, walks and borders. [UF/IFAS](https://ask.ifas.ufl.edu/publication/LH007) says it can rapidly invade flower and landscape beds. [NC State Extension](https://content.ces.ncsu.edu/bermudagrass-lawn-maintenance-calendar) says the same for North Carolina lawns.
+- **Bermudagrass** uses both. Clemson's [Home & Garden Information Center](https://hgic.clemson.edu/factsheet/bermudagrass/) says it is planted throughout South Carolina, and that its runners, above and below ground, are very difficult to control in flowerbeds, walks and borders. [UF/IFAS](https://ask.ifas.ufl.edu/publication/LH007) says it can rapidly invade flower and landscape beds. NC State Extension says the same for North Carolina lawns.
 - **St. Augustinegrass** is the most commonly used lawn grass in Florida, according to UF/IFAS. It spreads along the ground on stolons.
 - **Front Range lawns** use different grasses with the same habit. Colorado State's [Master Gardener notes](https://cmg.extension.colostate.edu/Gardennotes/561.pdf) describe Kentucky bluegrass as sod-forming, with underground rhizomes. They warn that buffalograss's aggressive stolons may invade flower beds and neighboring lawns, and call bermudagrass quite invasive where it is grown in Colorado.
 

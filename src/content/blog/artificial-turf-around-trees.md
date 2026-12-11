@@ -28,9 +28,9 @@ sources:
   - label: 'Rule 62-308.100, F.A.C., adopted rule text: synthetic turf on single-family lots, including proximity to trees (effective 19 May 2026)'
     url: https://flrules.org/gateway/readFile.asp?sid=0&tid=30839130&type=1&file=62-308.100.doc
     checked: '2026-09-12'
-  - label: 'Dennis and Jacobi, revised by Hammond, Colorado State University Extension Fact Sheet 7.420: Protecting Trees During Construction (revised 8/20)'
-    url: https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf
-    checked: '2026-09-12'
+  - label: 'Colorado State University Extension Fact Sheet 7.420: Protecting Trees During Construction (reviewed August 2025)'
+    url: https://extension.colostate.edu/resource/protecting-trees-during-construction/
+    checked: '2026-12-08'
   - label: 'International Society of Arboriculture, TreesAreGood.org: Avoiding Tree Damage During Construction (v02.2021)'
     url: https://www.treesaregood.org/Portals/0/TreesAreGood_Avoid%20Damage%20During%20Construction_0721.pdf
     checked: '2026-09-12'
@@ -58,7 +58,7 @@ related:
     - colorado-water-rebates-and-turf
 publicReferences:
   - https://flrules.org/gateway/readFile.asp?sid=0&tid=30839130&type=1&file=62-308.100.doc
-  - https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf
+  - https://extension.colostate.edu/resource/protecting-trees-during-construction/
   - https://www.treesaregood.org/Portals/0/TreesAreGood_Avoid%20Damage%20During%20Construction_0721.pdf
 ---
 
@@ -68,7 +68,7 @@ Most people picture tree roots going down. Mostly, they go out.
 
 [Colorado State University Extension](https://engagement.source.colostate.edu/want-to-remove-your-lawn-heres-how-not-to-kill-your-trees/) gives a rule of thumb: assume the vast majority of a tree's roots are in the top two feet of soil, spread as wide as the tree is tall. In compact or clay soil, it says 90 to 95% of roots sit in the top foot, and half sit in the top 4 to 6 inches.
 
-CSU's [fact sheet on protecting trees during construction](https://csfs.colostate.edu/wp-content/uploads/2024/01/Protecting-Trees-During-Construction-Fact-Sheet-7.420.pdf) puts it another way. The large woody roots are mostly 6 to 24 inches down. The root zone reaches out from the tree at least as far as the tree is tall. And a tree needs at least half its root system kept intact to stay healthy.
+CSU's [fact sheet on protecting trees during construction](https://extension.colostate.edu/resource/protecting-trees-during-construction/) puts it another way. The large woody roots are mostly 6 to 24 inches down. The root zone reaches out from the tree at least as far as the tree is tall. And a tree needs at least half its root system kept intact to stay healthy.
 
 [UF/IFAS Extension](https://gardeningsolutions.ifas.ufl.edu/plants/trees-and-shrubs/trees/tree-root-problems/) describes a carpet of roots just under the surface, reaching past the drip line. The drip line is the edge of the canopy. It is not where the roots stop.
 

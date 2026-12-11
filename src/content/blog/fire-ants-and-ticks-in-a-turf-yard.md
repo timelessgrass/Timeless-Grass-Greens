@@ -12,13 +12,13 @@ answer:
 faq:
   - q: Can fire ants build mounds under artificial turf?
     a: >-
-      Plan as if they can. <a href="https://ask.ifas.ufl.edu/publication/lh059" target="_blank" rel="nofollow noopener">UF/IFAS Extension</a> says red imported fire ants build mounds in almost any type of soil, and that colonies can occur in or under buildings. None of the extension guides we read describes a turf surface as a barrier. Treat the mounds before the install and watch the edges after it.
+      Plan as if they can. UF/IFAS Extension says red imported fire ants build mounds in almost any type of soil, and that colonies can occur in or under buildings. None of the extension guides we read describes a turf surface as a barrier. Treat the mounds before the install and watch the edges after it.
   - q: How long before installation should I treat fire ants?
     a: >-
-      Weeks, not days. <a href="https://ask.ifas.ufl.edu/publication/lh059" target="_blank" rel="nofollow noopener">UF/IFAS</a> says hydramethylnon, fipronil, indoxacarb, metaflumizone and spinosad baits reach maximum control 1 to 4 weeks after application, while insect growth regulator baits take 2 to 6 months. <a href="https://hgic.clemson.edu/factsheet/fire-ant-management-in-the-home-lawn/" target="_blank" rel="nofollow noopener">Clemson</a> treats any remaining problem mounds seven to ten days after the bait.
+      Weeks, not days. UF/IFAS says hydramethylnon, fipronil, indoxacarb, metaflumizone and spinosad baits reach maximum control 1 to 4 weeks after application, while insect growth regulator baits take 2 to 6 months. <a href="https://hgic.clemson.edu/factsheet/fire-ant-management-in-the-home-lawn/" target="_blank" rel="nofollow noopener">Clemson</a> treats any remaining problem mounds seven to ten days after the bait.
   - q: Can I spread fire ant bait over artificial turf?
     a: >-
-      Only if the product's label allows that site. <a href="https://ask.ifas.ufl.edu/publication/lh059" target="_blank" rel="nofollow noopener">UF/IFAS</a> says to use only pesticides labeled for the location you want to treat, and to always read and follow the label. Check your turf's care instructions too.
+      Only if the product's label allows that site. UF/IFAS says to use only pesticides labeled for the location you want to treat, and to always read and follow the label. Check your turf's care instructions too.
   - q: Will a turf yard keep ticks off my dog?
     a: >-
       No. The CDC says to check pets who go outdoors daily, use a tick preventive product and talk to your veterinarian. It warns that pets can carry ticks inside, where the ticks may then bite people.
@@ -49,7 +49,6 @@ sources:
     checked: '2026-09-12'
 publicReferences:
   - https://hgic.clemson.edu/factsheet/fire-ant-management-in-the-home-lawn/
-  - https://ask.ifas.ufl.edu/publication/lh059
 related:
   services:
     - residential-turf
@@ -74,7 +73,7 @@ What turf doesn't change:
 
 ## Fire ants nest in the ground, not the grass
 
-Fire ants don't need grass to thrive. [UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/lh059) says red imported fire ants build mounds in almost any type of soil. They prefer open, sunny places such as lawns, parks and pastures, and colonies can occur in or under buildings.
+Fire ants don't need grass to thrive. UF/IFAS Extension says red imported fire ants build mounds in almost any type of soil. They prefer open, sunny places such as lawns, parks and pastures, and colonies can occur in or under buildings.
 
 [NC State Extension](https://content.ces.ncsu.edu/fire-ants-in-turf) adds two details that matter in a turf yard:
 
