@@ -9,3 +9,4 @@ One line per publish, written by .github/workflows/weekly-publish.yml.
 2026-11-23 is-artificial-turf-slippery-when-wet
 2026-11-30 turf-installer-deposit-rules
 2026-12-07 backyard-bocce-court-size-and-surface
+2026-12-15 artificial-turf-in-a-catio
