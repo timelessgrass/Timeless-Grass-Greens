@@ -200,6 +200,11 @@ const crumbs = [
             </div>
           )}
           <p class="proof__note">Don&rsquo;t see your town? Call and ask.</p>
+          {m.slug === 'grand-strand' && <aside class="market-care" aria-labelledby="market-care-h">
+            <h3 id="market-care-h">Already have turf in the Grand Strand?</h3>
+            <p>For cleaning, pet-odor treatment or putting-green restoration, visit TIMELESS Turf Restoration.</p>
+            <a class="btn btn--ghost" href="https://timelessturfrestoration.com/services/" data-cta="care-grand-strand">See turf care services<Icon name="refresh" /></a>
+          </aside>}
         </div>
         <div data-reveal><AreaMap query={m.map.query} zoom={m.map.zoom} places={m.towns} label={m.name} /></div>
       </div>
@@ -211,3 +216,10 @@ const crumbs = [
   <OfferPanel band cta={m.slug} heading={m.close} pics={m.work.slice(0, 3)} market={m.slug} />
 
 </Base>
+
+<style>
+  .market-care { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+  .market-care h3 { font-size: 1.2rem; line-height: 1.3; margin: 0 0 .65rem; }
+  .market-care p { margin: 0 0 1rem; max-width: 48ch; color: var(--ink-dim); }
+  .market-care .btn { max-width: 100%; }
+</style>

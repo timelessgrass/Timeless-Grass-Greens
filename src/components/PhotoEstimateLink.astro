@@ -1,0 +1,18 @@
+---
+import { email } from '../data/brief';
+import Icon from './Icon.astro';
+interface Props { cta: string }
+const { cta } = Astro.props;
+const href = email ? `mailto:${email}?subject=${encodeURIComponent('Photos for my turf estimate')}&body=${encodeURIComponent('Hi Brian, I’d like a turf estimate.\n\nTown and state: \nWhat I want to use the space for: \n\nProject details: ')}` : null;
+---
+{href && <div class="photo-estimate">
+  <a class="btn btn--ghost" href={href} data-cta={`email-photos-${cta}`}><Icon name="mail" />Email yard photos</a>
+  <p>Include your town and state. No measurements needed to get started.</p>
+</div>}
+<style>
+  .photo-estimate { display: grid; justify-items: start; gap: .65rem; }
+  :global(.reading-estimate) .photo-estimate { margin-top: 1rem; }
+  .photo-estimate a { display: inline-flex; align-items: center; gap: .55rem; min-height: 44px; max-width: 100%; color: var(--ink); font-weight: 650; text-underline-offset: 4px; }
+  .photo-estimate :global(.ico) { width: 20px; height: 20px; flex: none; }
+  .photo-estimate p { margin: 0; max-width: 46ch; font-size: .95rem; line-height: 1.5; color: var(--ink-dim); }
+</style>

@@ -7,6 +7,7 @@
 import Icon from './Icon.astro';
 import Thumb from './Thumb.astro';
 import { contactFor } from '../data/contact';
+import PhotoEstimateLink from './PhotoEstimateLink.astro';
 interface Props { heading?: string; sub?: string; preset?: string; cta?: string; band?: boolean; pics?: string[]; market?: string }
 const {
   heading = 'See the plan before you decide.',
@@ -26,6 +27,7 @@ const { phone, phoneHref } = contactFor(market);
       <h2>{heading}</h2>
       <p>{sub}</p>
       {phoneHref && <a class="btn btn--ghost" href={phoneHref} data-cta={`call-${cta}`}><Icon name="phone" />Or call <span class="nowrap">{phone}</span></a>}
+      <PhotoEstimateLink cta={cta} />
       <div class="offer__pics">{pics.slice(0, 3).map((id) => <Thumb id={id} size={140} />)}</div>
     </div>
     <div class="offer__card" data-reveal>

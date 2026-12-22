@@ -1,6 +1,7 @@
 ---
 import Icon from './Icon.astro';
 import { contactFor } from '../data/contact';
+import PhotoEstimateLink from './PhotoEstimateLink.astro';
 interface Props { preset?: string; cta: string; market?: string }
 const { preset = '', cta, market } = Astro.props;
 const { phone, phoneHref } = contactFor(market);
@@ -13,4 +14,5 @@ const href = preset ? `/estimate/?use=${encodeURIComponent(preset)}` : '/estimat
     {phoneHref && <a class="btn btn--ghost" href={phoneHref} data-cta={`call-reading-${cta}`}>Call {phone}</a>}
   </div>
   <p class="reading-estimate__note">We’ll call to arrange a free site visit.</p>
+  <PhotoEstimateLink cta={`reading-${cta}`} />
 </aside>
